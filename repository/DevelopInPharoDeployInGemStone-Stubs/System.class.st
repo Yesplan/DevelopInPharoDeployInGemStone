@@ -2,32 +2,33 @@
 I am a stub for GemStone's System class
 "
 Class {
-	#name : #System,
-	#superclass : #Object,
-	#category : #'DevelopInPharoDeployInGemStone-Stubs'
+	#name : 'System',
+	#superclass : 'Object',
+	#category : 'DevelopInPharoDeployInGemStone-Stubs',
+	#package : 'DevelopInPharoDeployInGemStone-Stubs'
 }
 
-{ #category : #transactions }
+{ #category : 'transactions' }
 System class >> abortTransaction [
 ]
 
-{ #category : #locks }
+{ #category : 'locks' }
 System class >> addToCommitOrAbortReleaseLocksSet: aSet [
 ]
 
-{ #category : #transactions }
+{ #category : 'transactions' }
 System class >> commitTransaction [
 ]
 
-{ #category : #transactions }
+{ #category : 'transactions' }
 System class >> conflictReportString [
 ]
 
-{ #category : #private }
+{ #category : 'private' }
 System class >> enableAlmostOutOfMemoryError [
 	"See AlmostOutMemory in GemStone"
 ]
 
-{ #category : #locks }
+{ #category : 'locks' }
 System class >> readLock: anObject ifDenied: deniedBlock ifChanged: changedBlock [
 ]

@@ -1,5 +1,6 @@
 Class {
-	#name : #RepositoryViewLost,
-	#superclass : #GemStoneCompatibilityNotification,
-	#category : #'DevelopInPharoDeployInGemStone-Stubs'
+	#name : 'RepositoryViewLost',
+	#superclass : 'GemStoneCompatibilityNotification',
+	#category : 'DevelopInPharoDeployInGemStone-Stubs',
+	#package : 'DevelopInPharoDeployInGemStone-Stubs'
 }

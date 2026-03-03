@@ -1,13 +1,14 @@
 Class {
-	#name : #GsQuery,
-	#superclass : #Object,
-	#category : #'DevelopInPharoDeployInGemStone-Stubs'
+	#name : 'GsQuery',
+	#superclass : 'Object',
+	#category : 'DevelopInPharoDeployInGemStone-Stubs',
+	#package : 'DevelopInPharoDeployInGemStone-Stubs'
 }
 
-{ #category : #'instance creation' }
+{ #category : 'instance creation' }
 GsQuery class >> fromString: aString [
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 GsQuery >> bind: aString to: aValue [
 ]

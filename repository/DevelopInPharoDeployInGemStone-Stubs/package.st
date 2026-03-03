@@ -1,1 +1,1 @@
-Package { #name : #'DevelopInPharoDeployInGemStone-Stubs' }
+Package { #name : 'DevelopInPharoDeployInGemStone-Stubs' }

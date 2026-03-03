@@ -2,8 +2,8 @@
 I am here because Yesplan made a subclass of me to send multipart emails. In the long term, this class should not be here and a separate class to send emails with abstractions in both Pharo and GemStone could exist.
 "
 Class {
-	#name : #SendMail,
-	#superclass : #Object,
+	#name : 'SendMail',
+	#superclass : 'Object',
 	#instVars : [
 		'mailhostName',
 		'smtpPort',
@@ -20,55 +20,56 @@ Class {
 		'user',
 		'password'
 	],
-	#category : #'DevelopInPharoDeployInGemStone-Stubs'
+	#category : 'DevelopInPharoDeployInGemStone-Stubs',
+	#package : 'DevelopInPharoDeployInGemStone-Stubs'
 }
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> cc [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> cc: aString [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> crlfString [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> from [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> headers [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> mailhostName: aString [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> rcptTo: aString [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> sendCrlfString: aString [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> subject [
 	"Stub method -- only implemented in GemStone"
 ]
 
-{ #category : #accessing }
+{ #category : 'accessing' }
 SendMail >> to [
 	"Stub method -- only implemented in GemStone"
 ]
